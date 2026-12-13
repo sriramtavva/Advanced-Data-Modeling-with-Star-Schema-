@@ -13,17 +13,13 @@ The dataset was initially unstructured, containing numerous disconnected tables 
 #### Disorganized Data Model
 <img width="1768" height="856" alt="Messy Data Model SS" src="https://github.com/user-attachments/assets/a07ee32a-775a-41ce-95a3-c642f471c916" />
 
-### Power Query- Data Transformation & Setting Standards
+### Power Query- Data Modeling, Data Transformation & Setting Standards
 Organizing tables into dimension, fact, junk dimension, and support folder. The support folder contains tables that don't belong to neither fact or dimension tables, like the security table.
-1. Collect every table that describes it, and consolidate them into a single dimension like (dim_product) by doing split, merge, append, and drop. Repeat the same step over and over for each dimension table
-
-
-
-
-  
-2. 
-
-naming convention for the tables and the columns
+1. Collect every table that describes it, and consolidate them into a single dimension like (dim_product) by doing split, merge, append, pivot, unpivot, and drop any garbage columns. Repeat the same step over and over for each dimension table  
+2. Extracting dimension tables from facts, creating new tables to map between fact & dimensions by data enhancement
+3. Once the fact table is identified, then combine dimensions into the fact table and drop any garbage columns 
+4. Build relationships between the fact table and dimension tables
+5. Finally, do polishing and apply naming conventions for the tables and the columns by following standards
 
 
 
