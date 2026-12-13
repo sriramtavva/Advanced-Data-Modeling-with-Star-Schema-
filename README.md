@@ -37,12 +37,17 @@ Create roles in Manage Roles and write DAX for dynamic row-level security.
 
 <img width="1287" height="697" alt="RLS" src="https://github.com/user-attachments/assets/15b73083-d9eb-4532-959f-3d5f068b6c72" />
 
-
 ### Final Result
 Data model with a clean, healthy star schema where fact tables are surrounded by dimensions, every relationship and filter is going in the right direction, the numbers are protected for fast performance with accurate results 
 
+### Source data set:
+https://academy.datawithbaraa.com/digital-products/enrolled/955781?flash=checkout.already_purchased_error
 
-Source https://academy.datawithbaraa.com/digital-products/enrolled/955781?flash=checkout.already_purchased_error
+### Power BI Data Modeling Dashboard
+https://app.powerbi.com/groups/me/modeling/3ee57788-8935-412c-8de5-7953d01df3ad/modelView?experience=power-bi
+
+
+
 
 
 
