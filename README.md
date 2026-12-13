@@ -17,10 +17,32 @@ The dataset was initially unstructured, containing numerous disconnected tables 
 Organizing tables into dimension, fact, junk dimension, and support folder. The support folder contains tables that don't belong to neither fact or dimension tables, like the security table.
 1. Collect every table that describes it, and consolidate them into a single dimension like (dim_product) by doing split, merge, append, pivot, unpivot, and drop any garbage columns. Repeat the same step over and over for each dimension table  
 2. Extracting dimension tables from facts, creating new tables to map between fact & dimensions by data enhancement
-3. Once the fact table is identified, then combine dimensions into the fact table and drop any garbage columns 
+3. Once the fact table is identified, combine dimensions into the fact table and drop any garbage columns 
 4. Build relationships between the fact table and dimension tables
-5. Finally, do polishing and apply naming conventions for the tables and the columns by following standards
+5. Create shared dimensions and connect shared dimensions between multiple fact tables
+6. Do polishing and apply naming conventions for the tables and columns by following standards
+ 
+#### Healthy Data Model
+<img width="1765" height="870" alt="Healthy Star Schema" src="https://github.com/user-attachments/assets/ddc15729-8f6a-45ed-94e7-d1567cf17222" />
 
+
+### Validating the numbers in the report view.
+<img width="807" height="757" alt="Validation" src="https://github.com/user-attachments/assets/f371db31-21c4-4db4-97e8-adf9a472b6b9" />
+
+## Securing data model — Row-level Security
+#### Security requirement
+Sales date is restricted by reason. Each user may view only sales for their reason.
+Build a relationship between the security and dim_customer tables
+Create roles in Manage Roles and write DAX for dynamic row-level security.
+
+<img width="1287" height="697" alt="RLS" src="https://github.com/user-attachments/assets/15b73083-d9eb-4532-959f-3d5f068b6c72" />
+
+
+### Final Result
+Data model with a clean, healthy star schema where fact tables are surrounded by dimensions, every relationship and filter is going in the right direction, the numbers are protected for fast performance with accurate results 
+
+
+Source https://academy.datawithbaraa.com/digital-products/enrolled/955781?flash=checkout.already_purchased_error
 
 
 
